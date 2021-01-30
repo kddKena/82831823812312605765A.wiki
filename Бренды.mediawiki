@@ -1,0 +1,51 @@
+=== '''IT-компании''' ===
+
+# '''Google .Inc'''
+# '''8 G'''
+# '''[[Apple]]'''
+# '''Xiaomi'''
+# '''Sony'''
+# '''Open Ai .Inc'''
+# '''Adobe'''
+# '''Intel'''
+# '''Nvidia'''
+# '''VR'''
+
+=== '''Компании компьютерной периферии''' ===
+
+# '''Swift Keys'''
+# '''Logitech'''
+# '''Light Sync'''
+#'''Clear Sound'''
+
+=== '''Одежда''' ===
+
+# '''Yka'''
+# '''Nonames'''
+# '''Lita'''
+# '''Pixels'''
+#'''AnimatedCloths'''
+
+=== '''Компании Акины''' ===
+
+# '''Innovation .Inc'''
+# [[Akina Motors .Inc|'''Akina Motors .Inc''']]
+# '''Akina Furniture .Inc'''
+# '''Akina Armors .Inc'''
+# '''Akina Metalwork .Inc'''
+# '''Akina Post Stock .Inc'''
+# '''Akina Voice .Inc'''
+# [[Akina Films .Inc|'''Akina Films .Inc''']]
+# '''LEGO'''
+
+=== '''Компании производства питательных веществ''' ===
+
+# '''Frito Lay'''
+# '''FastFood'''
+# '''Dr.Peper'''
+
+=== '''Малозначительные компании''' ===
+
+# '''Hypixel'''
+# '''World of Dance'''
+
