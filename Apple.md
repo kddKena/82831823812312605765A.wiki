@@ -1,29 +1,29 @@
 ### ```Телефоны```
-**Iphone sp/20**
+**Iphone SP20**
 
-**Iphone s/20**
+**Iphone S20**
 
-**Iphone f/20**
+**Iphone F20**
 
-**Iphone w/20 | Iphone w/20 limpid**
+**Iphone W20 | Iphone W20 limpid**
 ### ```Планшеты```
-**Ipad sp/20**
+**Ipad SP20**
 
-**Ipad s/20**
+**Ipad S20**
 
-**Ipad f/20**
+**Ipad F20**
 
-**Ipad w/20 | Ipad w/20 limpid**
+**Ipad W20 | Ipad W20 limpid**
 ### ```Часы```
-**Apple Watch w/20 | Apple Watch w/20 limpid**
+**Apple Watch W20 | Apple Watch W20 limpid**
 ### ```Ноутбуки```
-**Macbook Air sp/20**
+**Macbook Air SP20**
 
-**Macbook Air s/20**
+**Macbook Air S20**
 
-**Macbook Air f/20**
+**Macbook Air F20**
 
-**Macbook Air w/20**
+**Macbook Air W20**
 ### ```Компьютеры```
 **Macbook Module**
 
