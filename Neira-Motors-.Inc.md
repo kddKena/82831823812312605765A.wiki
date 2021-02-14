@@ -1,11 +1,11 @@
 ### ```Лёгкие автомобили```
 **Neira Mustang**
 
-**Neira RX s/20**
+**Neira RX S20**
 
-**Neira RX f/20**
+**Neira RX F20**
 
-**Neira RX w/20**
+**Neira RX W20**
 
 ### ```Гипер автомобили```
 **Neira Ghost**
@@ -14,12 +14,12 @@
 
 **Neira Night Demon**
 
-**Neira RX Sport w/20**
+**Neira RX Sport W20**
 
 ### ```Внедорожники```
-**Neira Jeep f/20**
+**Neira Jeep F20**
 ### ```Мотоциклы```
-**Neira SP f/20**
+**Neira SP F20**
 ### ```Корабли```
-**Neira Trasport Side w/20**
+**Neira Trasport Side W20**
 ### ```Строительный транспорт```
