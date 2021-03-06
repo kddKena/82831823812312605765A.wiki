@@ -1,30 +1,46 @@
 ### ```Телефоны```
-**Iphone SP20**
+**iphone P20**
 
-**Iphone S20**
+**iphone S20**
 
-**Iphone F20**
+**iphone F20**
 
-**Iphone W20 | Iphone W20 limpid**
+**iphone W20 | iphone W20 limpid**
+
+**iphone Mini P21**
+
+**iphone P21 | iphone Max P21**
 ### ```Планшеты```
-**Ipad SP20**
+**ipad P20**
 
-**Ipad S20**
+**ipad S20**
 
-**Ipad F20**
+**ipad F20**
 
-**Ipad W20 | Ipad W20 limpid**
+**ipad W20 | Ipad W20 limpid**
+
+**ipad Air P21**
+
+**ipad Pro P21 | ipad Pro Max P21**
 ### ```Часы```
 **Apple Watch W20 | Apple Watch W20 limpid**
+
+**Apple Watch P21**
 ### ```Ноутбуки```
-**Macbook Air SP20**
+**MacBook Air P20**
 
-**Macbook Air S20**
+**MacBook Air S20**
 
-**Macbook Air F20**
+**MacBook Air F20**
 
-**Macbook Air W20**
+**MacBook Air W20**
+
+**MacBook Air Mini P21 | MacBook Air P21 | MacBook Air Pro P21**
 ### ```Компьютеры```
-**Macbook Module**
+**iMac Module**
 
-**Macbook Screen**
+**iMac Screen**
+
+**iMac Station**
+### ```Умные колонки```
+**Air Home**
