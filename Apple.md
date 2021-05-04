@@ -39,7 +39,7 @@
 ### ```Компьютеры```
 **iMac Module**
 
-**iMac**
+**iMac Screen**
 
 **iMac Station**
 ### ```Умные колонки```
