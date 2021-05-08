@@ -35,7 +35,7 @@
 
 **MacBook Air W20**
 
-**MacBook Air Mini P21 | MacBook Air P21 | MacBook Air Pro P21**
+**MacBook Air Mini P21 | MacBook Air P21 | MacBook Pro P21**
 ### ```Компьютеры```
 **iMac Module**
 
