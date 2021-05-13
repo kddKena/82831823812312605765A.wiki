@@ -1,0 +1,1 @@
+![](https://wiki.inspired-lua.org/images/b/bd/Cursors.png)
