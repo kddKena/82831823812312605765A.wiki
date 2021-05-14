@@ -37,10 +37,10 @@
 
 **MacBook Air Mini P21 | MacBook Air P21 | MacBook Pro P21**
 ### ```Компьютеры```
-**iMacModule**
+**iMac Module**
 
-**iMacScreen**
+**iMac Screen**
 
-**iMacStation P21**
+**iMac Station P21**
 ### ```Умные колонки```
 **Air Home**
