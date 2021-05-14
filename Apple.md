@@ -41,6 +41,6 @@
 
 **iMac Screen**
 
-**iMac Station P21**
+**iMacStation P21**
 ### ```Умные колонки```
 **Air Home**
