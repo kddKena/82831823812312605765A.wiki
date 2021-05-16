@@ -1,4 +1,4 @@
-[**Организации**](https://github.com/kddKena/82831823812312605765A/wiki/%D0%91%D1%80%D0%B5%D0%BD%D0%B4%D1%8B)\
+[**Компании**](https://github.com/kddKena/82831823812312605765A/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8)\
 [**Сервисы**](https://github.com/kddKena/82831823812312605765A/wiki/%D0%A1%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D1%8B)\
 [**Игры**](https://github.com/kddKena/82831823812312605765A/wiki/%D0%98%D0%B3%D1%80%D1%8B)\
 [**Движки**](https://github.com/kddKena/82831823812312605765A/wiki/%D0%94%D0%B2%D0%B8%D0%B6%D0%BA%D0%B8)    
