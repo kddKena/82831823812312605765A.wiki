@@ -1,29 +1,27 @@
 ## Компьютеры 
 * **iMac Module**
 * **iMac Screen**
-* **iMac Station P21**
+* **iMac Station Spring 21**
 ## Ноутбуки 
-* **MacBook Air P20**
-* **MacBook Air S20**
-* **MacBook Air F20**
-* **MacBook Air W20**
-* **MacBook Air Mini P21 | MacBook Air P21 | MacBook Pro P21**
+* **MacBook Air Spring 20**
+* **MacBook Air Summer 20**
+* **MacBook Air Fall 20**
+* **MacBook Air Winter20**
+* **MacBook Air Mini Spring 21 | MacBook Air Spring 21 | MacBook Pro Spring 21**
 ## Планшеты 
-* **ipad P20**
-* **ipad S20**
-* **ipad F20**
-* **ipad W20 | Ipad W20 limpid**
-* **ipad Air P21**
-* **ipad Pro P21 | ipad Pro Max P21**
+* **ipad Spring 20**
+* **ipad Summer 20**
+* **ipad Fall 20**
+* **ipad Winter 20 | Ipad Winter 20 limpid**
+* **ipad Air Spring 21 | ipad Pro Spring 21 | ipad Pro Max Spring 21**
 ## Телефоны 
-* **iphone P20**
-* **iphone S20**
-* **iphone F20**
-* **iphone W20 | iphone W20 limpid**
-* **iphone Mini P21**
-* **iphone P21 | iphone Max P21**
-## Часы 
-* **Apple Watch W20 | Apple Watch W20 limpid**
-* **Apple Watch P21**
+* **iphone Spring 20**
+* **iphone Summer 20**
+* **iphone Fall 20**
+* **iphone Winter 20 | iphone Winter20 limpid**
+* **iphone Mini Spring 21 | iphone Spring 21 | iphone Max Spring 21**
 ## Умные колонки 
 * **Air Home**
+## Часы 
+* **Apple Watch Winter 20 | Apple Watch Winter 20 limpid**
+* **Apple Watch Spring 21**
