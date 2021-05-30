@@ -1,7 +1,7 @@
-## Консоли 
-* **PlayStation**
-* **PlayStation Module**
-* **Playstation Module W20**
 ## Камеры 
 * **FX**
 * **FX-PRO**
+## Консоли 
+* **PlayStation**
+* **PlayStation Module**
+* **Playstation Module Winter 20**
