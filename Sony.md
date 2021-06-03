@@ -1,7 +1,11 @@
 ## Камеры 
 * **FX**
 * **FX-PRO**
+* **Module Cam**
+* **Quick Cam**
 ## Консоли 
 * **PlayStation**
+* **PlayStation Levitation**
+* **PlayStation Levitation Slim**
 * **PlayStation Module**
-* **Playstation Module Winter 20**
+* **PlayStation Module 4 XX**
