@@ -20,7 +20,7 @@
 * **iPad 1 Air XXI | iPad 1 Pro XXI | iPad 1 Pro Max XXI**
 * **iPad 2 Mini XXI | iPad Air 2 XXI | iPad 2 Pro XXI | iPad 2 Pro Max XXI**
 ## Твёрдые накопители
-* **Air Disk 2 Mini XXI | Air Disk 2 XXI**
+* **AirDisk 2 Mini XXI | AirDisk 2 XXI**
 ## Телефоны 
 * **iPhone 1 XX**
 * **iPhone 2 XX**
@@ -29,7 +29,7 @@
 * **iPhone 1 Mini XXI | iPhone 1 XXI | iPhone 1 Max XXI**
 * **iPhone 2 Mini XXI | iPhone 2 XXI | iPhone 2 Max XXI**
 ## Умные колонки 
-* **Air Home**
+* **AirHome**
 ## Часы 
 * **Apple Watch 4 XX | Apple Watch 4 XX limpid**
 * **Apple Watch 1 XXI**
