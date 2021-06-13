@@ -19,6 +19,8 @@
 * **iPad 4 XX | iPad 4 XX limpid**
 * **iPad 1 Air XXI | iPad 1 Pro XXI | iPad 1 Pro Max XXI**
 * **iPad 2 Mini XXI | iPad Air 2 XXI | iPad 2 Pro XXI | iPad 2 Pro Max XXI**
+## Сервера
+* **AirServer 2 XXI**
 ## Твёрдые накопители
 * **AirDisk 2 Mini XXI | AirDisk 2 XXI**
 ## Телефоны 
