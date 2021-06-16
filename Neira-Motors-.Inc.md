@@ -1,28 +1,28 @@
 ## Велосипеды
-* **Bicycle 2 XXI**
+* **Bicycle 2 021**
 ## Внедорожники 
-* **Jeep 3 XX**
-* **Jeep 2 XXI**
-* **Park 2 XXI**
+* **Jeep 3 020**
+* **Jeep 2 021**
+* **Park 2 021**
 ## Гипер автомобили 
 * **Ghost**
 * **Ghost 2**
 * **Lamborghini Terzo**
 * **Night Demon**
-* **RX Sport 4 XX**
+* **RX Sport 4 020**
 * **SX**
 * **XS**
 ## Лёгкие автомобили 
 * **Comfort**
 * **Mustang**
-* **RC 2 XXI**
-* **RX 2 XX**
-* **RX 3 XX**
-* **RX 4 XX**
-* **RX 2 XXI**
+* **RC 2 021**
+* **RX 2 020**
+* **RX 3 020**
+* **RX 4 020**
+* **RX 2 021**
 ## Мотоциклы 
-* **SP 3 XX**
-* **SP 2 XXI**
+* **SP 3 020**
+* **SP 2 021**
 ## Поезда
 * **Railway**
 ## Промышленный транспорт
