@@ -8,4 +8,4 @@
 * **PlayStation Levitation**
 * **PlayStation Levitation Slim**
 * **PlayStation Module**
-* **PlayStation Module 4 XX**
+* **PlayStation Module 4 020**
