@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/845630631979647006/858330436862607390/NoNames_.Ind.png)
+![](https://cdn.discordapp.com/attachments/845630631979647006/858331220429373450/NoNames_.Ind.png)
 # Nonames .Ind была создана 31.12.019
 ### Изначально это была маленькая кампания которая создавала игровые движки.
 ### На данный момент Nonames .Ind самая успешная кампания во всём мире.
