@@ -1,40 +1,35 @@
-## Компьютеры
-* **iMac Module**
-* **iMac Screen**
-* **iMac Station 1 021**
-* **iMac Station 2 021 | iMac Station 2 Pro 021**
-## Мониторы
-* **Pro Display 2 021**
-## Ноутбуки
-* **MacBook 1 Air 020**
-* **MacBook 2 Air 020**
-* **MacBook 3 Air 020**
-* **MacBook 4 Air 020**
-* **MacBook 1 Air Mini 021 | MacBook 1 Air 021 | MacBook 1 Pro 021**
-* **MacBook 2 Air Mini 021 | MacBook 2 Air 021 | MacBook 2 Pro 021**
-## Планшеты
-* **iPad 1 020**
-* **iPad 2 020**
-* **iPad 3 020**
-* **iPad 4 020 | iPad 4 020 limpid**
-* **iPad 1 Air 021 | iPad 1 Pro 021 | iPad 1 Pro Max 021**
-* **iPad 2 Mini 021 | iPad Air 2 021 | iPad 2 Pro 021 | iPad 2 Pro Max 021**
-## Сервера
-* **AirServer 2 021**
-## Твёрдые накопители
-* **AirDisk 2 Mini 021 | AirDisk 2 021**
-## Телефоны
-* **iPhone 1 020**
-* **iPhone 2 020**
-* **iPhone 3 020**
-* **iPhone 4 020 | iPhone 4 020 limpid**
-* **iPhone 1 Mini 021 | iPhone 1 021 | iPhone 1 Max 021**
-* **iPhone 2 Mini 021 | iPhone 2 021 | iPhone 2 Max 021**
-## Умные колонки
-* **AirHome**
-## Часы
-* **Apple Watch 4 020 | Apple Watch 4 020 limpid**
-* **Apple Watch 1 021**
-* **Apple Watch 2 021**
-## Электронная бумага
-* **Apple Book**
+# Apple Summer 021
+Компьютеры|Мониторы|Ноутбуки|Планшеты|Сервера|Твёрдые накопители|Телефоны|Часы|Электронная бумага
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+**iMac Station 2**|**Pro Display 2**|**MacBook Air Mini 2**|**iPad 2 Mini**|**AirServer 2**|**AirDisk 2 Mini**|**iPhone 2 Mini**|**Apple Watch 2**|**Apple Book**
+**iMac Station Pro 2**|**-**|**MacBook Air 2**|**iPad 2 Air**|**-**|**AirDisk 2**|**iPhone 2**|**-**|**-**
+**-**|**-**|**MacBook Pro 2**|**iPad 2 Pro**|**-**|**-**|**iPhone 2 Max**|**-**|**-**
+**-**|**-**|**-**|**iPad 2 Pro Max**|**-**|**-**|**-**|**-**|**-**
+
+# Apple Spring 021
+Компьютеры|Ноутбуки|Планшеты|Телефоны|Умные колонки|Часы
+:---:|:---:|:---:|:---:|:---:|:---:|
+**iMac Station 1**|**MacBook Air Mini 1**|**iPad 1 Air**|**iPhone 1 Mini**|**AirHome**|**Apple Watch 1**
+**-**|**MacBook Air 1**|**iPad 1 Pro**|**iPhone 1**|**-**|**-**
+**-**|**MacBook Pro 1**|**iPaa 1 Pro Max**|**iPhone 1 Max**|**-**|**-**
+
+# Apple Winter 020
+Ноутбуки|Планшеты|Телефоны|Часы
+:---:|:---:|:---:|:---:|
+**MacBook Air 4**|**iPad 4**|**iPhone 4**|**Apple Watch 4**
+**-**|**iPad 4 limpid**|**iPhone 4 limpid**|**-**
+
+# Apple Fall 020
+Компьютеры|Ноутбуки|Планшеты|Телефоны
+:---:|:---:|:---:|:---:|
+**iMac Screen**|**MacBook Air 3**|**iPad 3**|**iPhone 3**
+
+# Apple Summer 020
+Компьютеры|Ноутбуки|Планшеты|Телефоны
+:---:|:---:|:---:|:---:|
+**iMac Module**|**MacBook Air 2**|**iPad 2**|**iPhone 2**
+
+# Apple Spring 020
+Ноутбуки|Планшеты|Телефоны
+:---:|:---:|:---:|
+**MacBook Air 1**|**iPad 1**|**iPhone 1**
