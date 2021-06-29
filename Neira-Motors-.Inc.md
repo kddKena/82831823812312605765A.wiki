@@ -11,6 +11,7 @@
 
 # Neira Motors .Inc Winter 020
 Гипер автомобили|Лёгкие автомобили
+:---:|:---:
 **RX Sport 4**|**RX 4**
 
 # Neira Motors .Inc Fall 020
