@@ -11,7 +11,7 @@
 * **MacBook 3 Air 020**
 * **MacBook 4 Air 020**
 * **MacBook 1 Air Mini 021 | MacBook 1 Air 021 | MacBook 1 Pro 021**
-* **MacBook 2 Air Mini 021 | MacBook 1 Air 021 | MacBook 2 Pro 021**
+* **MacBook 2 Air Mini 021 | MacBook 2 Air 021 | MacBook 2 Pro 021**
 ## Планшеты
 * **iPad 1 020**
 * **iPad 2 020**
