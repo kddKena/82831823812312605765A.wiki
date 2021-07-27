@@ -1,34 +1,34 @@
-# Quuen Motors .Inc Summer 021
+# Quuen Motors Summer 021
 Велосипеды|Внедорожники|Кроссовер|Купе|Мотоцикл|Поезд|Родстер
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 **Bicycle 2**|**Jeep 2**|**Park 2**|**Lamborghini Terzo**|**SP 2**|**Railway**|**RC 2**
 **-**|**-**|**-**|**RX 2**|**-**|**-**|**-**|
 **-**|**-**|**-**|**SX**|**-**|**-**|**-**|
 
-# Quuen Motors .Inc Spring 021
+# Quuen Motors Spring 021
 Купе|Родстер
 :---:|:---:
 **XS**|**Comfort**
 
-# Quuen Motors .Inc Winter 020
+# Quuen Motors Winter 020
 Купе|
 :---:|
 **RX 4**
 **RX 4 Sport**
 
-# Quuen Motors .Inc Fall 020
+# Quuen Motors Fall 020
 Внедорожник|Купе|Мотоциклы
 :---:|:---:|:---:
 **Jeep 3**|**Night Demon**|**SP 3**
 **-**|**RX 3**|**-**
 
-# Quuen Motors .Inc Summer 020
+# Quuen Motors Summer 020
 Купе|
 :---:|
 **Ghost 2**
 **RX 2**
 
-# Quuen Motors .Inc Spring 020
+# Quuen Motors Spring 020
 Купе|
 :---:|
 **Ghost**
