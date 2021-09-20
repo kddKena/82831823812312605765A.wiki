@@ -1,1 +1,0 @@
-<progress max="5000000" value="1000000"></progress>
