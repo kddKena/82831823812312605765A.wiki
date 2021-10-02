@@ -3,7 +3,7 @@
 | Компьютеры           | Мониторы        | Наушники    | Ноутбуки         | Планшеты         | Сервера       | Твёрдые накопители | Телефоны         | Умные колонки | Часы            |
 | :------------------- | :-------------- | :---------- | :--------------- | :--------------- | :------------ | :----------------- | :--------------- | :------------ | :-------------- |
 | **iMac**             | **Pro Display** | **AirPods** | **MacBook Mini** | **iPad Mini**    | **AirServer** | **AirDisk Mini**   | **iPhone  Mini** | **AirHome**   | **Apple Watch** |
-| **iMac Pro**         |                 |             | **MacBook Air**  | **iPad Air**     |               | **AirDisk**        | **iPhone **      |               |                 |
+| **iMac Pro**         |                 |             | **MacBook Air**  | **iPad Air**     |               | **AirDisk**        | **iPhone**       |               |                 |
 | **iMac Station**     |                 |             | **MacBook Pro**  | **iPad Pro**     |               |                    | **iPhone  Max**  |               |                 |
 | **iMac Station Pro** |                 |             |                  | **iPad Pro Max** |               |                    |                  |               |                 |
 
@@ -13,7 +13,7 @@
 | Компьютеры           | Мониторы        | Ноутбуки         | Планшеты         | Сервера       | Твёрдые накопители | Телефоны         | Часы            | Электронная бумага |
 | :------------------- | :-------------- | :--------------- | :--------------- | :------------ | :----------------- | :--------------- | :-------------- | :----------------- |
 | **iMac Station**     | **Pro Display** | **MacBook Mini** | **iPad Mini**    | **AirServer** | **AirDisk Mini**   | **iPhone  Mini** | **Apple Watch** | **Apple Book**     |
-| **iMac Station Pro** |                 | **MacBook Air**  | **iPad Air**     |               | **AirDisk**        | **iPhone **      |                 |                    |
+| **iMac Station Pro** |                 | **MacBook Air**  | **iPad Air**     |               | **AirDisk**        | **iPhone**       |                 |                    |
 |                      |                 | **MacBook Pro**  | **iPad Pro**     |               |                    | **iPhone  Max**  |                 |                    |
 |                      |                 |                  | **iPad Pro Max** |               |                    |                  |                 |                    |
 
@@ -22,21 +22,21 @@
 | Компьютеры       | Ноутбуки         | Планшеты         | Телефоны         | Умные колонки | Часы            |
 | :--------------- | :--------------- | :--------------- | :--------------- | :------------ | :-------------- |
 | **iMac Station** | **MacBook Mini** | **iPad Air**     | **iPhone  Mini** | **AirHome**   | **Apple Watch** |
-|                  | **MacBook Air**  | **iPad Pro**     | **iPhone **      |               |                 |
+|                  | **MacBook Air**  | **iPad Pro**     | **iPhone**       |               |                 |
 |                  | **MacBook Pro**  | **iPad Pro Max** | **iPhone  Max**  |               |                 |
 
 # Apple Зима 020
 
 | Ноутбуки        | Планшеты        | Телефоны           | Часы            |
 | :-------------- | :-------------- | :----------------- | :-------------- |
-| **MacBook Air** | **iPad**        | **iPhone **        | **Apple Watch** |
+| **MacBook Air** | **iPad**        | **iPhone**         | **Apple Watch** |
 |                 | **iPad limpid** | **iPhone  limpid** |                 |
 
 # Apple Осень 020
 
-| Компьютеры      | Ноутбуки        | Планшеты | Телефоны    |
-| :-------------- | :-------------- | :------- | :---------- |
-| **iMac Screen** | **MacBook Air** | **iPad** | **iPhone ** |
+| Компьютеры      | Ноутбуки        | Планшеты | Телефоны   |
+| :-------------- | :-------------- | :------- | :--------- |
+| **iMac Screen** | **MacBook Air** | **iPad** | **iPhone** |
 
 # Apple Лето 020
 
