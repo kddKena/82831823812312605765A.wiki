@@ -1,30 +1,30 @@
-# Sony Лето 021
+# Sony Лето 21
 
 | Камеры         | Консоли                         |
 | -------------- | ------------------------------- |
 | **Module Cam** | **PlayStation Levitation**      |
 | **Quick Cam**  | **PlayStation Levitation Slim** |
 
-# Sony Весна 021
+# Sony Весна 21
 
 | Камеры     |
 | ---------- |
 | **FX**     |
 | **FX-PRO** |
 
-# Sony Зима 020
+# Sony Зима 20
 
 | Консоли                |
 | ---------------------- |
 | **PlayStation Module** |
 
-# Sony Лето 020
+# Sony Лето 20
 
 | Консоли                |
 | ---------------------- |
 | **PlayStation Module** |
 
-# Sony Весна 020
+# Sony Весна 20
 
 | Консоли         |
 | --------------- |
