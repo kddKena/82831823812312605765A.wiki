@@ -1,11 +1,11 @@
-# Smart Factory Осень 021
+# Smart Factory Осень 21
 
 | Производство          | Роботы        | Хранилище              |
 | --------------------- | ------------- | ---------------------- |
 | **Smart Factory BIG** | **Smart Bot** | **Mini Smart Storage** |
 | **Smart Reformer**    |               | **Smart Capsule**      |
 
-# Smart Factory Лето 021
+# Smart Factory Лето 21
 
 | Производство      | Роботы         | Хранилище      |
 | ----------------- | -------------- | -------------- |
