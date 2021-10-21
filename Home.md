@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/845630631979647006/897116511800528916/NoNames_4.png)
+![](https://media.discordapp.net/attachments/845630631979647006/900630334780108820/NoNames.png)
 
 ## Навигация
 
